@@ -2,11 +2,11 @@
 
 - [General Issues](#general-issues)
   * [How to install the addon?](#how-to-install-the-addon)
-  * [Why doesn't the addon show up when installed?](#why-doesn-t-the-addon-show-up-when-installed)
+  * [Why doesn't the addon show up when installed?](#why-doesnt-the-addon-show-up-when-installed)
   * [Why can't I click on `Transform VMF 3D Sky` after selecting the 3D sky?](#why-cant-i-click-on-transform-vmf-3d-sky-after-selecting-the-3d-sky)
   * [Why are all the props in the center after importing?](#why-are-all-the-props-in-the-center-after-importing)
   * [Why am I getting weird errors after updating the addon?](#why-am-i-getting-weird-errors-after-updating-the-addon)
-  * [Why does the addon say that SourceIO isn't installed even though it is?](#why-does-the-addon-say-that-sourceio-isn-t-installed-even-though-it-is)
+  * [Why does the addon say that SourceIO isn't installed even though it is?](#why-does-the-addon-say-that-sourceio-isnt-installed-even-though-it-is)
 - [Console Errors](#console-errors)
   * [`[WARNING] UNSUPPORTED MATERIAL PARAMS: whatever`](#warning-unsupported-material-params-whatever)
   * [`[ERROR] LOADING OVERLAY FAILED: NO OVERLAY TARGET FACES FOUND FOR info_overlay_xxxxx`](#error-loading-overlay-failed-no-overlay-target-faces-found-for-info_overlay_xxxxx)
@@ -19,7 +19,7 @@
   * [Can I export the map as VMF?](#can-i-export-the-map-as-vmf)
   * [Does this work for Apex Legends?](#does-this-work-for-apex-legends)
   * [How to export the map into other 3D software?](#how-to-export-the-map-into-other-3d-software)
-  * [(Experimental) How to export into Unreal Engine 4?](#-experimental--how-to-export-into-unreal-engine-4)
+  * [(Experimental) How to export into Unreal Engine 4?](#experimental-how-to-export-into-unreal-engine-4)
   * [How to import the players and camera too?](#how-to-import-the-players-and-camera-too)
 
 If you run into issues, please first check if your issue is listed here and if the instructions help fix it.
