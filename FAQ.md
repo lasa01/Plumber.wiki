@@ -25,7 +25,8 @@
 If you run into issues, please first check if your issue is listed here and if the instructions help fix it.
 Always make sure you are using the latest version of the addon and a supported Blender version (2.82 or newer).
 If you encounter an issue not covered here or the instructions didn't solve your issue,
-you can open a new issue on the [issues page](https://github.com/lasa01/io_import_vmf/issues).
+you can ask on the [AGR TechSupport Discord's](https://discord.gg/wd8Rcdj) #blender channel
+or open a new issue on the [issues page](https://github.com/lasa01/io_import_vmf/issues).
 
 ## General Issues
 
