@@ -81,15 +81,13 @@ for instructions on how to correctly configure the addon.
 You forgot to enable Blender Source Tools after installing it. Go to the preferences and enable BST to fix it.
 
 ### `[ERROR] OPTIMIZING PROP prop_static_xxxxx FAILED: 'bpy_prop_collection[key]: key "Armature" not found'`
-This can happen if your Blender is in German or some other non-English language.
-You can either disable `Optimize props` in the import settings or change the language to English to work around the problem.
+Update the addon. This has been fixed in version 0.6.1.
 
 ### `ModuleNotFoundError: No module named 'vmfpy'`
 This is a weird issue. Try to remove the addon and reinstall. I guess you can also try to restart your PC.
 
 ### `Exception: Incompatible SourceIO version. Only versions up to 3.7.0 are supported.`
-The error tells you what's wrong. You shouldn't be using SourceIO anyway, BST works better.
-I won't add support for newer versions since the integration would get really messy.
+Update the addon. Latest SourceIO support was added in version 0.6.1.
 
 ## General Questions
 
