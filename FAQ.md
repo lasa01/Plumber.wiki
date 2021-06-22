@@ -113,13 +113,13 @@ OBJ doesn't export normal maps but exports opacity masks.
 
 ### How to export into Unreal Engine 4 with blended materials?
 You can use Blender Datasmith Export to export Blender scenes into UE4.
-The addon converts material nodes into UE4-equivalent nodes, so it should work without `Simple Materials` enabled.
+The addon converts material nodes into UE4-equivalent nodes, so it will work without `Simple Materials` enabled.
 
 The `Map Range` node is however not supported (which is required for blended materials).
 I have forked the addon and added support for that node [here](https://github.com/lasa01/blender-datasmith-export).
 You need to install the fork linked above before continuing (the master branch, which the link leads to). 
 
-The addon however requires paid (40$) DatasmithBlenderContent for full material support.
+The addon requires paid (40$) DatasmithBlenderContent for full material support.
 
 You also need to run [this script](https://gist.github.com/lasa01/efacca7853d68a7ebd9f03979e5d6b8b) in Blender before exporting.
 It will make the imported materials datasmith-compatible, but will remove prop colors since they can't be ported.
