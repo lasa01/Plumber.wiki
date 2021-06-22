@@ -19,7 +19,7 @@
   * [Can I export the map as VMF?](#can-i-export-the-map-as-vmf)
   * [Does this work for Apex Legends?](#does-this-work-for-apex-legends)
   * [How to export the map into other 3D software?](#how-to-export-the-map-into-other-3d-software)
-  * [(Experimental) How to export into Unreal Engine 4?](#experimental-how-to-export-into-unreal-engine-4)
+  * [How to export into Unreal Engine 4 with blended materials?](#how-to-export-into-unreal-engine-4-with-blended-materials)
   * [How to import the players and camera too?](#how-to-import-the-players-and-camera-too)
 
 If you run into issues, please first check if your issue is listed here and if the instructions help fix it.
