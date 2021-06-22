@@ -111,9 +111,7 @@ The exported simple materials could be different from in-game materials.
 FBX exports normal maps but no opacity masks.
 OBJ doesn't export normal maps but exports opacity masks.
 
-### (Experimental) How to export into Unreal Engine 4?
-This is an experimental method for advanced users, you should use the general method above unless you want to experiment.
-
+### How to export into Unreal Engine 4 with blended materials?
 You can use [Blender Datasmith Export](https://github.com/0xafbf/blender-datasmith-export/) to export Blender scenes into UE4.
 The addon converts material nodes into UE4-equivalent nodes, so it should work without `Simple Materials` enabled.
 
