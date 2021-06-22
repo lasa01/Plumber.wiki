@@ -119,10 +119,12 @@ The addon converts material nodes into UE4-equivalent nodes, so it should work w
 
 The `Map Range` node is however not supported (which is required for blended materials).
 I have forked the addon and added support for that node [here](https://github.com/lasa01/blender-datasmith-export).
-There are still two issues: the addon requires paid (40$) DatasmithBlenderContent for full material support,
-and the prop color implementation can't be translated into UE4, so you will probably need to remove it from every prop material (the Object Data node).
+You need to install the fork linked above before continuing (the master branch, which the link leads to). 
 
-For the prop color issue, you can run [this script](https://gist.github.com/lasa01/efacca7853d68a7ebd9f03979e5d6b8b) in Blender before exporting. You will lose prop colors, however.
+The addon however requires paid (40$) DatasmithBlenderContent for full material support.
+
+You also need to run [this script](https://gist.github.com/lasa01/efacca7853d68a7ebd9f03979e5d6b8b) in Blender before exporting.
+It will make the imported materials datasmith-compatible, but will remove prop colors since they can't be ported.
 
 ### How to import the players and camera too?
 You can do this with HLAE AGR.
