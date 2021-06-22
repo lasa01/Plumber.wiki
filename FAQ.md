@@ -112,7 +112,7 @@ FBX exports normal maps but no opacity masks.
 OBJ doesn't export normal maps but exports opacity masks.
 
 ### How to export into Unreal Engine 4 with blended materials?
-You can use [Blender Datasmith Export](https://github.com/0xafbf/blender-datasmith-export/) to export Blender scenes into UE4.
+You can use Blender Datasmith Export to export Blender scenes into UE4.
 The addon converts material nodes into UE4-equivalent nodes, so it should work without `Simple Materials` enabled.
 
 The `Map Range` node is however not supported (which is required for blended materials).
