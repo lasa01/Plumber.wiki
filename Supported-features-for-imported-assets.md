@@ -1,5 +1,3 @@
-# Supported features for imported assets
-
 This page lists features of imported assets that are converted into Blender for Plumber 1.0.
 The supported features are grouped by asset types.
 
