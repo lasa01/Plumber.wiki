@@ -149,6 +149,11 @@ and also works with most other shaders.
 - $vertexcolor
 - %compilenolight
 
+### Unsupported shaders
+- DecalModulate
+- EyeRefract
+- Other special shaders, most likely
+
 ## Textures (.vtf)
 
 Supports importing single-frame textures.
