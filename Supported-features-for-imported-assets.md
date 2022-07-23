@@ -152,6 +152,7 @@ and also works with most other shaders.
 ### Unsupported shaders
 - DecalModulate
 - EyeRefract
+- Lightmapped_4WayBlend
 - Other special shaders, most likely
 
 ## Textures (.vtf)
