@@ -84,7 +84,7 @@ Some materials are handled with special handlers, which support the following pa
 
 ### Supported parameters
 Most shaders are handled with a generic handler, which supports parameters of
-VerteLitGeneric, LightmappedGeneric, UnlitGeneric, WorldVertexTransition and Character shaders,
+VerteLitGeneric, LightmappedGeneric, UnlitGeneric, WorldVertexTransition, Lightmapped_4WayBlend and Character shaders,
 and also works with most other shaders.
 
 - $addbumpmaps
@@ -152,7 +152,6 @@ and also works with most other shaders.
 ### Unsupported shaders
 - DecalModulate
 - EyeRefract
-- Lightmapped_4WayBlend
 - Other special shaders, most likely
 
 ## Textures (.vtf)
