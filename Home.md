@@ -1,3 +1,4 @@
-Welcome to the io_import_vmf wiki!
+Welcome to the Plumber wiki!
 
-# [Frequently Asked Questions](https://github.com/lasa01/io_import_vmf/wiki/FAQ)
+# [Frequently Asked Questions](https://github.com/lasa01/Plumber/wiki/FAQ-(Plumber))
+# [Supported features for imported assets](https://github.com/lasa01/Plumber/wiki/Supported-features-for-imported-assets)
